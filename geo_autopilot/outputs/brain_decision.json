@@ -1,7 +1,7 @@
 {
   "metrics": {
-    "date": "2026-11-30",
-    "ts": "2026-11-30T08:52:48",
+    "date": "2026-12-01",
+    "ts": "2026-12-01T02:45:09",
     "gvi": 5.64,
     "gvi_source": "geo_baseline.overall(重测样本不足 n=0<174，已忽略)",
     "gvi_delta": null,
