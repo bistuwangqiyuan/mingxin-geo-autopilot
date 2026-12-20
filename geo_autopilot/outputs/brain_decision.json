@@ -1,7 +1,7 @@
 {
   "metrics": {
-    "date": "2026-12-19",
-    "ts": "2026-12-19T17:13:42",
+    "date": "2026-12-20",
+    "ts": "2026-12-20T05:30:27",
     "gvi": 5.64,
     "gvi_source": "geo_baseline.overall(重测样本不足 n=0<174，已忽略)",
     "gvi_delta": null,
@@ -76,7 +76,7 @@
     "summary_zh": "站内已就绪，今日重点是推进站外信源与收录（多为人工项，已生成待办）。",
     "llm_error": {
       "ai_gateway": "no_ai_gateway_key",
-      "providers": "all_providers_failed: ['tongyi: http_400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"id\":\"5c1', 'kimi: http_429: {\"error\":{\"message\":\"Your account org-4c54422a2a1240959f1bdf87242b0a10 \\\\u003cak-fbgjw5tyrfei11gtt79i\\\\u003e is suspended due to insufficient balance, please recharge your account or che', 'glm: http_429: {\"error\":{\"code\":\"1113\",\"message\":\"余额不足或无可用资源包,请充值。\"}}']",
+      "providers": "all_providers_failed: ['tongyi: http_400: {\"error\":{\"message\":\"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\"type\":\"A', 'kimi: http_429: {\"error\":{\"message\":\"Your account org-4c54422a2a1240959f1bdf87242b0a10 \\\\u003cak-fbgjw5tyrfei11gtt79i\\\\u003e is suspended due to insufficient balance, please recharge your account or che', 'glm: http_429: {\"error\":{\"code\":\"1113\",\"message\":\"余额不足或无可用资源包,请充值。\"}}']",
       "bl": "bl_empty_stdout: {\n  \"error\": {\n    \"code\": 1,\n    \"message\": \"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-payment\",\n "
     },
     "proposal_topup": "deterministic"
